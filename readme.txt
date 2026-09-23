@@ -4,7 +4,7 @@ Tags: role based pricing, wholesale, b2b, user role pricing, hide price
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -143,6 +143,10 @@ Uninstalling deletes the plugin's own settings, which includes your pricing rule
 
 == Changelog ==
 
+= 1.1.2 =
+* Tweak: the plugin author now shows as "WooManagers (WMGRs)" on the Plugins screen, matching the WordPress.org listing.
+* No functional changes.
+
 = 1.1.1 =
 * Fix: the selected variation's price was hidden on variable products when a pricing rule applied (WooCommerce's same-price detection). The discounted variation price now always displays.
 
@@ -153,6 +157,9 @@ Uninstalling deletes the plugin's own settings, which includes your pricing rule
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+Maintenance release: corrects the plugin author name. No functional changes.
 
 = 1.1.1 =
 Fixes the variation price not displaying on variable products when a pricing rule applies. Recommended for all users.

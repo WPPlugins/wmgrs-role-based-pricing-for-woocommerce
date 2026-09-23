@@ -3,13 +3,13 @@
  * Plugin Name: WMGRs Role Based Pricing for WooCommerce
  * Plugin URI: https://woomanagers.com/extensions/role-based-pricing-for-woocommerce/
  * Description: Set different prices per user role — percentage discounts, fixed discounts, or fixed prices — storewide or for specific products. Hide prices from guests.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 4.0
  * WC tested up to: 10.1
- * Author: WMGRs
+ * Author: WooManagers (WMGRs)
  * Author URI: https://woomanagers.com/
  * License: GPL-2.0+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -20,7 +20,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'WMRBP_VERSION' ) ) {
-	define( 'WMRBP_VERSION', '1.1.1' );
+	define( 'WMRBP_VERSION', '1.1.2' );
 }
 
 if ( ! defined( 'WMRBP_PLUGIN_DIR' ) ) {
