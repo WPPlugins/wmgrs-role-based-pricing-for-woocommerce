@@ -1,18 +1,18 @@
-=== WMGRs Role Based Pricing for WooCommerce ===
+=== B2BM Role Based Pricing for WooCommerce ===
 Contributors: woomanagers
 Tags: role based pricing, wholesale, b2b, user role pricing, hide price
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Role based pricing for WooCommerce: set wholesale and B2B prices per user role, storewide or per product, and hide prices from guests.
 
 == Description ==
 
-Role Based Pricing for WooCommerce lets you charge different prices to different types of customers. Wholesale buyers, trade accounts, VIP members and staff can each see their own price, while everyone else sees your normal retail price.
+**[B2BM Role Based Pricing for WooCommerce](https://b2bmanagers.com/extensions/role-based-pricing-for-woocommerce/)**, by B2B Managers, lets you charge different prices to different types of customers. Wholesale buyers, trade accounts, VIP members and staff can each see their own price, while everyone else sees your normal retail price.
 
 A standard WooCommerce store has one price per product, so every visitor sees the same number. That works for retail and breaks the moment you sell to businesses. Wholesale buyers expect trade prices, distributors negotiate their own rates, and members expect the discount they pay a subscription for. Without role based pricing you end up running a second store, maintaining duplicate products, or emailing a price list and taking orders by hand.
 
@@ -56,20 +56,47 @@ Wholesale and trade suppliers, B2B stores selling to businesses as well as consu
 
 The plugin adds no database tables and loads no front-end JavaScript or CSS. Pricing is applied through WooCommerce's own price filters, and variation price caches are keyed per role so the cache keeps working instead of being bypassed. Uninstalling removes its own two options and leaves nothing behind.
 
-It is compatible with WooCommerce High-Performance Order Storage (HPOS).
+It is compatible with WooCommerce High-Performance Order Storage (HPOS) and the block-based Cart & Checkout.
 
-= Free and premium =
+= Free and Pro =
 
 Everything described above is free and unlimited — there is no cap on rules, roles or products.
 
-A premium version is available at [woomanagers.com](https://woomanagers.com/) for stores that need customer-specific pricing (a rate for one named buyer), category-level rules, tiered quantity pricing, price display customisation such as "You save 20%", CSV import and export of rules, and scheduled pricing with start and end dates.
+For stores that have outgrown role discounts, [Role Based Pricing Pro for WooCommerce](https://b2bmanagers.com/extensions/role-based-pricing-pro-for-woocommerce/) is available from B2B Managers. It adds:
+
+* Pricing for one named customer, without creating a role for a single buyer
+* CSV price-list import and export
+* Rules that target categories, brands and tags
+* Pricing by customer country
+* Scheduled rules with start and end dates
+* Exclusions, minimum prices and rounding
+
+Pro reads the same rules and settings, so nothing needs to be set up again when you upgrade. The free plugin works on its own and does not require Pro.
+
+= Part of the B2B Managers range =
+
+This plugin is part of a free range of B2B and wholesale tools for WooCommerce by B2B Managers. Each plugin works on its own and they work well together:
+
+* [Tiered Pricing for WooCommerce](https://wordpress.org/plugins/wmgrs-tiered-pricing-for-woocommerce/) — quantity-based bulk discounts that stack on the role price.
+* [Hide Price and Add to Cart for WooCommerce](https://wordpress.org/plugins/hide-price-and-add-to-cart-for-woocommerce/) — hide prices and the Add to Cart button by role, user, product or category.
+* [Quick Order Form for WooCommerce](https://wordpress.org/plugins/quick-order-form-for-woocommerce/) — a one-page bulk order form that shows each customer their own price.
+* [Catalog Access Rules for WooCommerce](https://wordpress.org/plugins/wmgrs-catalog-access-rules-for-woocommerce/) — hide products or categories from guests or selected roles.
+* [Minimum Order Quantity & Amount for WooCommerce](https://wordpress.org/plugins/wmgrs-minimum-order-quantity-amount-for-woocommerce/) — minimum quantities, pack sizes and a minimum order amount.
+* [Request a Quote for WooCommerce](https://wordpress.org/plugins/wmgrs-request-a-quote-for-woocommerce/) — let customers request a quote instead of checking out.
+* [Registration Form & Account Approval for WooCommerce](https://wordpress.org/plugins/wmgrs-registration-form-account-approval-for-woocommerce/) — custom registration fields and manual approval of new customer accounts.
+* [Tax and VAT Exempt for WooCommerce](https://wordpress.org/plugins/wmgrs-tax-and-vat-exempt-for-woocommerce/) — VAT number field and tax-exempt customers.
+* [Hide Payment & Shipping Methods by User Role for WooCommerce](https://wordpress.org/plugins/hide-payment-and-shipping-methods-for-woocommerce/) — a different checkout for each customer group.
+
+= Documentation and support =
+
+Documentation, setup guides and the full B2B Managers extension catalogue are on [b2bmanagers.com](https://b2bmanagers.com/). For questions about this plugin, visit the [plugin page](https://b2bmanagers.com/extensions/role-based-pricing-for-woocommerce/) or use the wordpress.org support forum.
 
 == Installation ==
 
 1. Upload the plugin and activate it.
 2. Go to WooCommerce → Role Based Pricing → Add Rule.
 3. Pick the user role, the adjustment type and amount, and whether the rule applies storewide or to selected products.
-4. Drag rules to set priority — the first matching rule wins.
+4. Use the ▲/▼ arrows in the rule list to set priority — the first matching rule wins.
 5. Guest price hiding and the struck-through original price are under the Display & Guest Prices tab.
 
 == Frequently Asked Questions ==
@@ -130,9 +157,13 @@ No. There are no extra database tables, no front-end scripts and no background p
 
 Yes. The plugin declares compatibility with WooCommerce High-Performance Order Storage and works with both legacy and high-performance order tables.
 
+= Is there a Pro version? =
+
+Yes. [Role Based Pricing Pro for WooCommerce](https://b2bmanagers.com/extensions/role-based-pricing-pro-for-woocommerce/) adds per-customer pricing, CSV price lists, category, brand and tag targeting, pricing by country and scheduled rules. Everything described on this page is included in the free plugin.
+
 = What happens to my rules if I uninstall? =
 
-Uninstalling deletes the plugin's own settings, which includes your pricing rules. Product prices themselves are untouched — they simply go back to showing the same price to everyone.
+Uninstalling deletes the plugin's own settings, which includes your pricing rules. If Role Based Pricing Pro or the B2B Managers Suite is installed, the rules are kept because they use them. Product prices themselves are untouched — they simply go back to showing the same price to everyone.
 
 == Screenshots ==
 
@@ -142,6 +173,12 @@ Uninstalling deletes the plugin's own settings, which includes your pricing rule
 4. Display & Guest Prices: sale-style display and hiding prices from logged-out visitors.
 
 == Changelog ==
+
+= 1.1.3 =
+* Brand: WooManagers is now B2B Managers. The plugin is now called "B2BM Role Based Pricing for WooCommerce", and the author name and links point to b2bmanagers.com. Your rules and settings are unchanged.
+* Tweak: uninstalling keeps your rules while Role Based Pricing Pro or the B2B Managers Suite is installed, because they share them.
+* Tweak: the plugin stands down when Role Based Pricing Pro is active, so rules are never applied twice.
+* Compatibility: tested with WooCommerce 11.2; declares compatibility with the block-based Cart & Checkout.
 
 = 1.1.2 =
 * Tweak: the plugin author now shows as "WooManagers (WMGRs)" on the Plugins screen, matching the WordPress.org listing.
@@ -157,6 +194,9 @@ Uninstalling deletes the plugin's own settings, which includes your pricing rule
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.3 =
+Rebrand to B2B Managers and WooCommerce 11.2 compatibility. Your rules and settings are unchanged.
 
 = 1.1.2 =
 Maintenance release: corrects the plugin author name. No functional changes.

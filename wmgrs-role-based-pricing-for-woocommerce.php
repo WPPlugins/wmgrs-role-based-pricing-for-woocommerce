@@ -1,16 +1,16 @@
 <?php
 /**
- * Plugin Name: WMGRs Role Based Pricing for WooCommerce
- * Plugin URI: https://woomanagers.com/extensions/role-based-pricing-for-woocommerce/
+ * Plugin Name: B2BM Role Based Pricing for WooCommerce
+ * Plugin URI: https://b2bmanagers.com/extensions/role-based-pricing-for-woocommerce/
  * Description: Set different prices per user role — percentage discounts, fixed discounts, or fixed prices — storewide or for specific products. Hide prices from guests.
- * Version: 1.1.2
+ * Version: 1.1.3
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 4.0
- * WC tested up to: 10.1
- * Author: WooManagers (WMGRs)
- * Author URI: https://woomanagers.com/
+ * WC tested up to: 11.2
+ * Author: B2B Managers
+ * Author URI: https://b2bmanagers.com/
  * License: GPL-2.0+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: wmgrs-role-based-pricing-for-woocommerce
@@ -20,7 +20,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'WMRBP_VERSION' ) ) {
-	define( 'WMRBP_VERSION', '1.1.2' );
+	define( 'WMRBP_VERSION', '1.1.3' );
 }
 
 if ( ! defined( 'WMRBP_PLUGIN_DIR' ) ) {
@@ -32,12 +32,13 @@ if ( ! defined( 'WMRBP_URL' ) ) {
 }
 
 /**
- * Declare HPOS compatibility (we don't touch order storage, but declaring
- * avoids the incompatibility warning).
+ * Declare compatibility with HPOS (we don't touch order storage) and the
+ * block-based Cart & Checkout (prices are set on the product itself).
  */
 add_action( 'before_woocommerce_init', function () {
 	if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', __FILE__, true );
 	}
 } );
 
@@ -49,6 +50,13 @@ add_action( 'plugins_loaded', function () {
 			esc_html_e( 'Role Based Pricing for WooCommerce requires WooCommerce to be installed and active.', 'wmgrs-role-based-pricing-for-woocommerce' );
 			echo '</p></div>';
 		} );
+		return;
+	}
+
+	// The Pro version replaces this plugin and reads the same rules and
+	// settings, so stand down when it is active to avoid applying every
+	// rule twice and showing a duplicate menu.
+	if ( defined( 'WMRBP_PRO_VERSION' ) ) {
 		return;
 	}
 
