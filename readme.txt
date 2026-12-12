@@ -1,18 +1,18 @@
-=== B2BM Role Based Pricing for WooCommerce ===
+=== Role Based Pricing for WooCommerce by B2B Managers ===
 Contributors: woomanagers
-Tags: role based pricing, wholesale, b2b, user role pricing, hide price
+Tags: role based pricing, wholesale pricing, wholesale prices, user role pricing, b2b
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Role based pricing for WooCommerce: set wholesale and B2B prices per user role, storewide or per product, and hide prices from guests.
+Role based pricing for WooCommerce: wholesale prices, trade discounts and B2B pricing by user role, storewide or per product. Hide prices from guests.
 
 == Description ==
 
-**[B2BM Role Based Pricing for WooCommerce](https://b2bmanagers.com/extensions/role-based-pricing-for-woocommerce/)**, by B2B Managers, lets you charge different prices to different types of customers. Wholesale buyers, trade accounts, VIP members and staff can each see their own price, while everyone else sees your normal retail price.
+**Role based pricing for WooCommerce: wholesale prices, trade discounts and B2B prices by user role.** [Role Based Pricing for WooCommerce](https://b2bmanagers.com/extensions/role-based-pricing-for-woocommerce/), by B2B Managers, lets you charge different prices to different types of customers. Wholesale buyers, trade accounts, VIP members and staff can each see their own price, while everyone else sees your normal retail price.
 
 A standard WooCommerce store has one price per product, so every visitor sees the same number. That works for retail and breaks the moment you sell to businesses. Wholesale buyers expect trade prices, distributors negotiate their own rates, and members expect the discount they pay a subscription for. Without role based pricing you end up running a second store, maintaining duplicate products, or emailing a price list and taking orders by hand.
 
@@ -101,6 +101,14 @@ Documentation, setup guides and the full B2B Managers extension catalogue are on
 
 == Frequently Asked Questions ==
 
+= How do I give a user role a discount in WooCommerce? =
+
+Add a rule, choose the role, choose "Percentage discount" or "Fixed discount" and enter the amount. Apply it to all products for a storewide role based discount, or to specific products. Customers with that role see the discounted price everywhere, with no coupon code.
+
+= Can I set a price for one specific customer? =
+
+The free plugin prices by user role, so the usual way is to give that customer a role of their own. Customer-specific pricing for one named customer, without creating a role, is part of Role Based Pricing Pro.
+
 = How do I set wholesale prices in WooCommerce? =
 
 Create a user role for your wholesale customers (most B2B registration plugins add one, or you can use an existing role), then add a rule in this plugin targeting that role — for example a 20% percentage discount on all products. Assign the role to a customer and they see wholesale prices the moment they log in.
@@ -174,6 +182,11 @@ Uninstalling deletes the plugin's own settings, which includes your pricing rule
 
 == Changelog ==
 
+= 1.1.4 =
+* Tweak: the plugin is now called "Role Based Pricing for WooCommerce by B2B Managers". Your pricing rules are unchanged.
+* Tweak: updated plugin description, tags and FAQ.
+* No functional changes.
+
 = 1.1.3 =
 * Brand: WooManagers is now B2B Managers. The plugin is now called "B2BM Role Based Pricing for WooCommerce", and the author name and links point to b2bmanagers.com. Your rules and settings are unchanged.
 * Tweak: uninstalling keeps your rules while Role Based Pricing Pro or the B2B Managers Suite is installed, because they share them.
@@ -194,6 +207,9 @@ Uninstalling deletes the plugin's own settings, which includes your pricing rule
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.4 =
+Name change only: the plugin is now called "Role Based Pricing for WooCommerce by B2B Managers". No functional changes.
 
 = 1.1.3 =
 Rebrand to B2B Managers and WooCommerce 11.2 compatibility. Your rules and settings are unchanged.

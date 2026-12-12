@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: B2BM Role Based Pricing for WooCommerce
+ * Plugin Name: Role Based Pricing for WooCommerce by B2B Managers
  * Plugin URI: https://b2bmanagers.com/extensions/role-based-pricing-for-woocommerce/
  * Description: Set different prices per user role — percentage discounts, fixed discounts, or fixed prices — storewide or for specific products. Hide prices from guests.
- * Version: 1.1.3
+ * Version: 1.1.4
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -20,7 +20,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'WMRBP_VERSION' ) ) {
-	define( 'WMRBP_VERSION', '1.1.3' );
+	define( 'WMRBP_VERSION', '1.1.4' );
 }
 
 if ( ! defined( 'WMRBP_PLUGIN_DIR' ) ) {
